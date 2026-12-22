@@ -1,0 +1,11 @@
+{
+  "experiment": "c2-prod8",
+  "training_runs": 10,
+  "starting_conditions": 20,
+  "branches_per_start": 2,
+  "wins_before": 15,
+  "wins_after": 252,
+  "faults": 0,
+  "lower_bound_points": 46,
+  "threshold_points": 5
+}
