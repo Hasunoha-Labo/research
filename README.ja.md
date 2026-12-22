@@ -4,6 +4,10 @@
 
 私たちは沖縄県石垣市で子どもや家族の支援に携わりながら、ソフトウェアを開発しています。ここでは、開発中の四つのプロジェクトから一部のコードを取り出しました。ゲームのインストールや個人情報の入力は不要です。世界の動きを決める規則を試したり、地図を変えたり、実験結果を再計算したりできます。
 
+## 各プロジェクトの実装と起動手順
+
+[goccha-v2](https://github.com/Hasunoha-Labo/goccha-v2/blob/main/README.ja.md) · [World Studio](https://github.com/Hasunoha-Labo/world-studio/blob/main/README.ja.md) · [FTL-Agent](https://github.com/Hasunoha-Labo/ftl-agent/blob/main/README.ja.md) · [Typo IME](https://github.com/Hasunoha-Labo/typo-ime/blob/main/README.ja.md)
+
 ## 手元で試す
 
 | プロジェクト | 確かめること | リポジトリの直下で実行するコマンド |
@@ -23,6 +27,6 @@ GPT-Adaを使えるようになれば、同じ開発時間でもっと多くの�
 
 ## 公開するものと問い合わせ先
 
-コードの一部、テスト、集計結果を公開しています。アプリ全体、ゲーム素材、モデルの重み、個々の入力記録は含みません。結果についてお問い合わせの際は、プロジェクト名、コミット、実行したコマンドをお書きください。個人情報や支援記録は送らないでください。
+このリポジトリには、短い実験のコード、テスト、集計結果を収めています。アプリ全体、ゲーム素材、モデルの重み、個々の入力記録は含みません。結果についてお問い合わせの際は、プロジェクト名、コミット、実行したコマンドをお書きください。個人情報や支援記録は送らないでください。
 
 [ハスノハLabo](https://github.com/Hasunoha-Labo) · [研究開発のお問い合わせ](mailto:research@hasunoha-labo.com)

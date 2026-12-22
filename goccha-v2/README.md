@@ -2,7 +2,7 @@
 
 English · [日本語](README.ja.md) · [All projects](../README.md)
 
-We are building a world model for a game. Our goal is to simulate how places and their inhabitants change over time. Here, a world model means an explicit simulation of game rules. This example isolates one decision a resident makes on a trip through town.
+We are developing [goccha-v2](https://github.com/Hasunoha-Labo/goccha-v2) as a voxel simulation adventure built around a world model. The simulation tracks changes to places and their inhabitants over time. This example isolates one decision a resident makes on a trip through town.
 
 ## What happens after an interruption?
 

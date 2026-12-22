@@ -4,6 +4,10 @@ English · [日本語](README.ja.md)
 
 We build software in Ishigaki, Japan, where we work with children and families. This repository contains small, runnable parts of four projects in development. You can test a simulation rule, change a map or check a published result without installing a game or sharing personal data.
 
+## Project source code and setup
+
+[goccha-v2](https://github.com/Hasunoha-Labo/goccha-v2) · [World Studio](https://github.com/Hasunoha-Labo/world-studio) · [FTL-Agent](https://github.com/Hasunoha-Labo/ftl-agent) · [Typo IME](https://github.com/Hasunoha-Labo/typo-ime)
+
 ## Choose an experiment
 
 | Project | Question | Run from the repository root |
