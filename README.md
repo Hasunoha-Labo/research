@@ -21,9 +21,16 @@ Clone this repository or download its ZIP and open a terminal in the extracted d
 
 ## What we want to test next
 
-One idea is a version of World Studio that lets a creator select tiles with a single switch. The creator should still be able to build a route, test it and undo an edit. The current example tests route selection only.
+Can AI add a new rule to a working game without breaking the rest, quickly enough for the child who asked for it to try it in the same session? One example is a bridge that falls when a heavy cart crosses it, placed, tested and undone with a single switch. The change has to work in the Rust simulation, the Godot client and the World Studio editor.
 
-If we gain access to GPT-Ada, we would like to try more control designs in the same development time. We would compare them with our current coding tools on the same tasks, tracking which edits remain possible, unintended edits and staff review time. The results here come from our existing projects. Whether an adaptation helps a child participate is a separate question to explore with them.
+If we gain access to GPT-Ada, our staff would run it and check each build before a child tries it. We would start with fictional requests and simulated switch input. GPT-Ada and current coding agents would get the same unseen tasks, code, tools and time, with repeated trials. We would count:
+
+- results that pass hidden tests and staff review before the deadline without manual fixes
+- existing behaviors broken
+- disagreements between editor and game
+- minutes of staff review
+
+None of this has started. The results in this repository come from our existing projects. Whether such changes help a child take part is a separate question to explore with them.
 
 ## Scope and contact
 
