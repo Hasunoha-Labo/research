@@ -2,7 +2,7 @@
 
 [English](README.md) · 日本語 · [プロジェクト一覧](../README.ja.md)
 
-[goccha-v2](https://github.com/Hasunoha-Labo/goccha-v2/blob/main/README.ja.md)は世界モデルを備えたボクセルシミュレーションアドベンチャーです。地形や住人の行動が時間とともに変わる世界を目指して開発しています。ここでは、町を歩く住人が次の行き先を決める仕組みを取り出しました。
+[goccha-v2](https://github.com/Hasunoha-Labo/goccha-v2/blob/main/README.ja.md)は世界モデルを有するボクセルシミュレーションアドベンチャーです。地形や住人の行動が時間とともに変わる世界を目指して開発しています。ここでは、町を歩く住人が次の行き先を決める仕組みを取り出しました。
 
 ## 用事を中断した住人の出発時刻
 
